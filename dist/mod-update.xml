@@ -1,4 +1,4 @@
-<modUpdate schemaVersion="1" id="ItsFrosti.OptimizationsMod" version="1.1.0" minimumLoaderVersion="1.0.6" sha256="e2408fe77500940fe5e26c446b16ba62598c59037df36cefa0f67a2af0fa7318" url="https://github.com/ItsFrostyYo/SubnauticaOptimizationMod/releases/download/v1.1.0/SubnauticaOptimizationMod.dll">
+<modUpdate schemaVersion="1" id="ItsFrosti.OptimizationsMod" version="1.2.0" minimumLoaderVersion="1.0.6" sha256="2a410ffc434acb18619b8b635ace9370a284bc8eff6c8e091bf9bd9f8b42db50" url="https://github.com/ItsFrostyYo/SubnauticaOptimizationMod/releases/download/v1.2.0/SubnauticaOptimizationMod.dll">
   <target version="September2018" />
   <target version="December2021" />
 </modUpdate>

@@ -12,11 +12,15 @@
     <DebugSymbols>false</DebugSymbols>
     <GameRoot Condition="'$(GameRoot)' == ''">C:\Program Files (x86)\Steam\steamapps\common</GameRoot>
     <GameManaged>$(GameRoot)/Subnautica2018/Subnautica_Data/Managed</GameManaged>
-    <LoaderDirectory Condition="'$(LoaderDirectory)' == ''">$(MSBuildThisFileDirectory)../SNSRModLoader/artifacts/package/Mods/Loader</LoaderDirectory>
+    <LoaderDirectory Condition="'$(LoaderDirectory)' == '' and Exists('$(MSBuildProjectDirectory)/obj/loader-sdk/1.0.6/SNSRModLoader.dll')">$(MSBuildProjectDirectory)/obj/loader-sdk/1.0.6</LoaderDirectory>
+    <LoaderDirectory Condition="'$(LoaderDirectory)' == ''">$(GameRoot)/Subnautica2021/Mods/Loader</LoaderDirectory>
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="Plugin/**/*.cs" />
     <Compile Include="Optimizations/**/*.cs" />
+    <EmbeddedResource Include="Optimizations/StreamingBudgets/streaming-*.json">
+      <LogicalName>%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
     <Reference Include="SNSRModLoader"><HintPath>$(LoaderDirectory)/SNSRModLoader.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="0Harmony"><HintPath>$(LoaderDirectory)/0Harmony.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="UnityEngine"><HintPath>$(GameManaged)/UnityEngine.dll</HintPath><Private>false</Private></Reference>
