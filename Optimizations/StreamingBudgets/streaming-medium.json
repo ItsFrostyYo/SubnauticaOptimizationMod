@@ -5,5 +5,5 @@
     "maxInsideFrameMs":3,
     "preLoad":1,
     "warmupAllShaders":false,
-    "batchLoadRings":2
+    "batchLoadRings":1
 }

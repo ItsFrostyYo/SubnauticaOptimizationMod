@@ -1,8 +1,8 @@
 {
     "disableFarColliders":false,
-    "maxFrameMs":3,
-    "maxSubFrameMs":4,
-    "maxInsideFrameMs":2,
+    "maxFrameMs":4,
+    "maxSubFrameMs":5,
+    "maxInsideFrameMs":3,
     "preLoad":1,
     "warmupAllShaders":false,
     "batchLoadRings":1

@@ -48,8 +48,6 @@ namespace ItsFrosti.OptimizationsMod
             var nativeReadout = frameRateOption.GetComponentInChildren<uGUI_SliderWithLabel>(true);
             nativeReadout.enabled = false;
             var valueLabel = nativeReadout.label;
-            // The stock readout is sized for numbers. Make room on the left
-            // so the value stays inside the right edge of the options panel.
             valueLabel.alignment = TextAnchor.MiddleRight;
             valueLabel.text = "None";
             var valueRect = valueLabel.rectTransform;

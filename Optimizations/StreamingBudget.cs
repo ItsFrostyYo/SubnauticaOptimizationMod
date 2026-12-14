@@ -18,7 +18,6 @@ namespace ItsFrosti.OptimizationsMod.Optimizations
             var readPreset = AccessTools.Method(typeof(StreamingBudget), nameof(ReadPreset));
             foreach (var instruction in instructions)
             {
-                // Replace the file read on 2018. 2021 loads its full preset before the postfix.
                 if (instruction.opcode == OpCodes.Call && instruction.operand is MethodInfo method
                     && method.DeclaringType == typeof(File) && method.Name == nameof(File.ReadAllText))
                 {
@@ -43,7 +42,6 @@ namespace ItsFrosti.OptimizationsMod.Optimizations
 
             var path = (string)GetStreamingSettingsFile.Invoke(null, new object[] { QualitySettings.GetQualityLevel() });
             var json = ReadEmbeddedPreset(path);
-            // Fields absent from the mod JSON, including the 2021 octree settings, keep their loaded values.
             if (json != null) JsonUtility.FromJsonOverwrite(json, ___settings);
         }
 
