@@ -1,7 +1,9 @@
+using SNSRModLoader;
 using HarmonyLib;
 
 namespace ItsFrosti.OptimizationsMod.Optimizations
 {
+    [TargetVersions(GameVersion.September2018, GameVersion.December2021)]
     [HarmonyPatch(typeof(MainGameController), "UpdateAutoAssetCollection")]
     internal static class GarbageCleanup
     {

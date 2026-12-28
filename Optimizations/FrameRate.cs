@@ -1,3 +1,4 @@
+using SNSRModLoader;
 using HarmonyLib;
 using UnityEngine;
 
@@ -11,12 +12,14 @@ namespace ItsFrosti.OptimizationsMod.Optimizations
             int applied = Application.targetFrameRate;
         }
 
+        [TargetVersions(GameVersion.September2018, GameVersion.December2021)]
         [HarmonyPatch(typeof(MainMenuController), "Start")]
         private static class ApplyMainMenuFrameRate
         {
             private static void Postfix() => Apply();
         }
 
+        [TargetVersions(GameVersion.September2018, GameVersion.December2021)]
         [HarmonyPatch(typeof(MainMenuContinue), "Start")]
         private static class ApplyContinueFrameRate
         {

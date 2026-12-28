@@ -1,3 +1,4 @@
+using SNSRModLoader;
 using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
@@ -7,6 +8,7 @@ using UnityEngine;
 
 namespace ItsFrosti.OptimizationsMod.Optimizations
 {
+    [TargetVersions(GameVersion.September2018, GameVersion.December2021)]
     [HarmonyPatch(typeof(LargeWorldStreamer), "LoadSettings")]
     internal static class StreamingBudget
     {

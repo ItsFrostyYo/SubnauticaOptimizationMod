@@ -1,3 +1,4 @@
+using SNSRModLoader;
 using System;
 using System.Collections;
 using HarmonyLib;
@@ -5,6 +6,7 @@ using UnityEngine;
 
 namespace ItsFrosti.OptimizationsMod.Optimizations
 {
+    [TargetVersions(GameVersion.September2018, GameVersion.December2021)]
     [HarmonyPatch(typeof(Base), "Deinitialize")]
     internal static class KeepBasePrefabs
     {
@@ -20,6 +22,7 @@ namespace ItsFrosti.OptimizationsMod.Optimizations
         }
     }
 
+    [TargetVersions(GameVersion.September2018, GameVersion.December2021)]
     [HarmonyPatch(typeof(AssetBundleManager), "Deinitialize")]
     internal static class KeepBaseBundle
     {

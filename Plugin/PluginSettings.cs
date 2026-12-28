@@ -4,6 +4,7 @@ using UnityEngine;
 
 namespace ItsFrosti.OptimizationsMod
 {
+    [TargetVersions(GameVersion.September2018, GameVersion.December2021)]
     [HarmonyPatch(typeof(uGUI_OptionsPanel), "AddTabs")]
     internal static class PluginSettings
     {
@@ -82,6 +83,7 @@ namespace ItsFrosti.OptimizationsMod
             if (frameRateOption != null) frameRateOption.SetActive(QualitySettings.vSyncCount == 0);
         }
 
+        [TargetVersions(GameVersion.September2018, GameVersion.December2021)]
         [HarmonyPatch(typeof(uGUI_OptionsPanel), "OnVSyncChanged")]
         private static class SyncFrameRateOptions
         {
